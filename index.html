@@ -1,0 +1,50 @@
+<html> 
+<head> 
+<title>Igor Ksiazek</title> 
+<p align="left"> <font color="red" size="7" face="Arial">Szkielet zaliczeniowy JavaScript Igor Ksiazek 3F</font> </p> <br>  
+
+<script language="JavaScript"> 
+// Funkcja uniwersalna do otwierania okienek
+function WinOpen(zadanie, typ) {
+    let width = 715;
+    let height = 380;
+    let left = 400;
+
+    if (zadanie <= 6) { width = 160; } // mniejsze okna dla zadań 3-6
+
+    // Budowanie nazwy pliku
+    let url;
+    if (typ === 'ksia') {
+        url = `zadanie${zadanie}_ksia.html`;
+    } else if (typ === 'kod') {
+        url = `zadanie${zadanie}_kod_ksia.html`;
+    }
+
+    let okno = `okienko_z${zadanie}`;
+    if (typ === 'kod') { okno += `_kod`; }
+
+    window.open(url, okno, `toolbar=no,directories=no,menubar=no,height=${height},width=${width},top=200,left=${left}`);
+}
+
+// Funkcja do zamykania okna
+function okno_zamknij() { 
+    window.close();
+}
+</script> 
+</head> 
+
+<body> 
+<form> 
+<script>
+for (let i = 3; i <= 32; i++) {
+    document.write(`<input type="button" value="zadanie${i}_ksiazek" onclick="WinOpen(${i}, 'ksia')"> `);
+    document.write(`<input type="button" value="zadanie${i}_kod_ksiazek" onclick="WinOpen(${i}, 'kod')"> <br><br>`);
+    document.write(`<HR SIZE=4 WIDTH=50% ALIGN=LEFT COLOR=red>`);
+}
+</script>
+
+<br><br> 
+<input type="button" value="zamknij okno" onclick="okno_zamknij()"/> 
+</form> 
+</body> 
+</html>

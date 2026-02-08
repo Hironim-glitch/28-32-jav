@@ -1,0 +1,42 @@
+<html>
+<head>
+<title>KOD  Zadanie 32  Ksiazek</title>
+</head>
+<body>
+
+<h2>KOD zadania 32</h2>
+
+<textarea cols="120" rows="40">
+<html> 
+     <head> 
+           <script type="text/javascript"> 
+              function telefon(marka_ksia,model_ksia,siec_ksia)
+  { 
+   this.marka=marka_ksia; 
+   this.model=model_ksia; 
+   this.siec=siec_ksia;   
+  }
+              telefon.prototype.wypisz = function () 
+      { 
+         alert(this.marka + ' ' + this.model+ ' ' + this.siec); 
+      }; 
+  var telefon1 = new telefon("iphone", "6", "4G"); 
+  var telefon2 = new telefon('samsung', "galaxy", '5G'); 
+  telefon1.wypisz(); 
+  telefon2.wypisz(); 
+                document.write("dostęp do właściwości"+"<br>"); 
+
+     document.write("pierwszy telefon"+"   "+telefon1.marka+"   "+telefon1.model+"   "+telefon1.siec); 
+            </script> 
+     </head> 
+<body> 
+ <br>
+   programowanie obiektowe   
+</body> 
+</html>
+
+
+</textarea>
+
+</body>
+</html>

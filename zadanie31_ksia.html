@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie – programowanie obiektowe</title>
+
+<script type="text/javascript">
+
+var telefon = {
+    marka: 'iPhone',
+    model: '6',
+    siec: '4G',
+    pokaz: function () {
+        document.write(
+            "marka: " + this.marka + "<br>" +
+            "model: " + this.model + "<br>" +
+            "siec: " + this.siec + "<br>"
+        );
+    }
+};
+
+
+telefon.pokaz();
+
+
+telefon.wlasciciel = "Ksiazek";
+
+
+telefon.wypisz = function () {
+    alert("Właściciel: " + this.wlasciciel);
+};
+
+telefon.wypisz();
+
+</script>
+</head>
+
+<body>
+<br>
+<b>Programowanie obiektowe</b><br><br>
+
+Obiekt: <b>telefon</b><br><br>
+
+Pola obiektu:<br>
+marka<br>,
+model<br>,
+siec<br><br>,
+
+Metoda obiektu:<br>
+wypisz()<br><br>,
+
+Nowe pole (poza ciałem obiektu):<br>
+wlasciciel<br><br>,
+
+Nowa metoda:<br>
+telefon.wypisz()<br>
+
+</body>
+</html>
